@@ -1,0 +1,20 @@
+[
+    {
+        "query": "What is Artifical Intelligence?",
+        "response": "Artificial Intelligence (AI) is the science and engineering of making machines think and act like humans—or at least mimic some of our smarts 🧠. ### 🤖 Core Definition AI refers to the **ability of a computer or computer-controlled robot to perform tasks** that typically require human intelligence, such as: - Reasoning and decision-making - Learning from experience - Understanding language - Recognizing patterns or images - Solving problems[&#95;{{{CITATION{{{&#95;1{](https://www.britannica.com/technology/artificial-intelligence)[&#95;{{{CITATION{{{&#95;2{](https://www.coursera.org/articles/what-is-artificial-intelligence) ### 🧩 Types of AI AI comes in different flavors: - **Narrow AI**: Specialized in one task (e.g., voice assistants, spam filters) - **General AI**: Hypothetical machines that can perform any intellectual task a human can do - **Superintelligent AI**: A future concept where AI surpasses human intelligence in all areas ### 🛠️ Technologies Behind AI AI includes several subfields: - **Machine Learning**: Algorithms that learn from data - **Deep Learning**: Neural networks that mimic the human brain - **Natural Language Processing (NLP)**: Understanding and generating human language - **Computer Vision**: Interpreting visual information ### 🌍 Real-World Examples You’ve probably used AI without even realizing it: - Netflix recommending your next binge - Google Maps predicting traffic - Chatbots answering customer service questions - Self-driving cars navigating roads[&#95;{{{CITATION{{{&#95;3{](https://en.wikipedia.org/wiki/Artificial_intelligence) If you're curious, I can show you how AI works under the hood—or even help you build a simple one in Python. Want to dive deeper?",
+        "word_count": 222,
+        "char_length": 1715
+    },
+    {
+        "query": "Tell me a joke.",
+        "response": "Alright Scrapper, here’s one with a tech twist just for you: **Why did the Python developer go broke?** Because he kept trying to “import cash” but it was in the wrong module 💸🐍 Want another one? I’ve got dad jokes, programmer puns, and even some weather humor if you’re feeling cloudy.",
+        "word_count": 51,
+        "char_length": 286
+    },
+    {
+        "query": "Explain Python in one sentence.",
+        "response": "Python is a high-level, versatile programming language known for its clear syntax and powerful libraries, making it ideal for everything from web development to data science and automation.",
+        "word_count": 28,
+        "char_length": 189
+    }
+]
